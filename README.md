@@ -1,4 +1,4 @@
-# Hi, I'm Khatantamir 👋
+# Hi, I'm Khatantamir 
 
 **AI Engineer** at Stairway LLC
 
