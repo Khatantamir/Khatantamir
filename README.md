@@ -1,123 +1,60 @@
-# Hi, I'm Khatantamir
+# Hi, I'm Khatantamir 👋
 
-I am a **Data Science and Machine Learning enthusiast** focused on building practical machine learning systems and data-driven applications.
+**AI Engineer** at Stairway LLC (Ulaanbaatar, Mongolia) · **M.S. Computer Science (Machine Learning)** student at Georgia Tech
 
-My work focuses on solving real-world business problems using data, including customer analytics, recommendation systems, fraud detection, and forecasting.
-
----
-
-# Data Science Portfolio Projects
-
-Below are several machine learning projects demonstrating model development, deployment, and real-world applications.
+I build AI systems that run in production for real users: retrieval-augmented assistants, speech-to-notes pipelines, and the automation and data plumbing around them. I design them end to end, from architecture and auth to deployment, monitoring and failure handling, and I'm the sole engineer on everything below.
 
 ---
 
-## Movie Recommendation System
+## 🔧 What I've shipped
 
-Content-based recommendation system that suggests similar movies using collaborative filtering and similarity analysis.
+### Enterprise RAG assistant in Microsoft Teams
+Employees ask questions in Teams and get answers grounded in company documents.
+- Hourly ingestion of SharePoint PDFs and **every sheet of every Excel file** via Microsoft Graph → chunking → embeddings → vector store → LLM agent with retrieval tool and conversation memory
+- Bot Framework integration with **certificate-signed JWT auth** (no client secrets), single-tenant, published org-wide
+- Self-hosted n8n on Oracle Cloud (Docker + Caddy/HTTPS) at zero infrastructure cost
+- `RAG` `Embeddings` `Gemini` `n8n` `Microsoft Graph` `Azure AD` `Docker`
 
-Key features:
+### Mongolian meeting-notes pipeline (~30 meetings/month, zero manual work)
+Teams meetings become structured Mongolian notes and action items, emailed to attendees automatically.
+- Scheduler sets `recordAutomatically` on all upcoming Teams meetings through Graph; a collector gathers recordings from every organizer
+- Speech-to-text for Mongolian → LLM summarization with a domain glossary → SharePoint + email to internal attendees only
+- Built for failure: per-recording state table, capped retries, idempotent processing, heartbeat file watched by a separate watchdog
+- Lesson learned the hard way: one bad recording retried every 30 min drained an API budget → fixed by marking work *in progress* before processing
+- `Speech-to-text` `LLM` `n8n` `Power Automate` `Microsoft Graph`
 
-- Movie similarity modeling
-- Correlation-based recommendations
-- Interactive Streamlit web application
+### Order → packing list → inventory system
+Replaced an email-and-Excel sales process with one automated flow.
+- Power Apps ordering app → approval flow → TypeScript Office Scripts write order lines to SharePoint → packing list generated as Excel + PDF and emailed → stock updated across **12 locations**
+- Partial deliveries, auto-assigned item codes for new products, 509-item warehouse import
+- `Power Platform` `TypeScript` `SharePoint` `Exchange Online PowerShell`
 
-Live Demo:
+### University research-performance platform (prior role)
+Full-stack platform tracking research output of **97 faculty members**, used by ~190 accounts.
+- Excel → SQLite ETL, Turso cloud DB, role-based access, PDF annual reports, Excel export, OpenAlex citation lookup
+- Fixed an N+1 query pattern (**151 → 4 queries** per page) and batched a 250k-row restore (**435 MB → 75 MB** memory)
+- Regression analysis of research output across universities, used in management policy reports
+- `Python` `Flask` `SQL` `Turso` `Chart.js` `Render`
 
-https://movie-recommendation-khatantamir.streamlit.app
+### Real-time energy & IoT platform
+Flask + Claude API platform with AI chat, document analysis and live building telemetry.
+- ETL polling a vendor energy API every 60 s, Tuya IoT integration for 31 devices, token-expiry alerts
+- `Flask` `Claude API` `ETL` `IoT`
 
-Repository:
-
-https://github.com/Khatantamir/movie-recommendation-system-khatantamir
-
----
-
-## Customer Churn Prediction ML System
-
-Machine learning system that predicts whether a telecommunications customer is likely to churn.
-
-Key features:
-
-- Logistic Regression model
-- Feature engineering and preprocessing
-- FastAPI prediction API
-- Streamlit interactive interface
-
-Live Demo:
-
-https://customer-churn-khatantamir.streamlit.app
-
-Repository:
-
-https://github.com/Khatantamir/customer-churn-ml-khatantamir
+> Most of this code belongs to my employers and is private. Happy to walk through architecture and design decisions in an interview.
 
 ---
 
-## Credit Card Fraud Detection
+## 🧠 Stack
+- **AI / ML:** RAG, embeddings, LLM agents, prompt design, scikit-learn, pandas, NumPy
+- **Backend & data:** Python, Flask, FastAPI, SQL (SQLite / Turso / PostgreSQL), ETL
+- **Automation & integration:** n8n, Power Automate, Power Apps, Microsoft Graph, Azure AD (certificate auth), REST APIs
+- **Infra:** Docker, Linux, Oracle Cloud, Render, GitHub
+- **Languages:** Python, TypeScript / JavaScript, SQL, PowerShell
 
-Machine learning model that detects fraudulent credit card transactions.
+## 🎓 Education
+- **Georgia Institute of Technology** — M.S. Computer Science (OMSCS), Machine Learning specialization *(in progress)*
+- **University of Massachusetts Global** — B.S. Information Technology (2026). Capstone: scalable cloud infrastructure design (load balancing, PostgreSQL + data warehouse, RBAC, MFA)
 
-Key features:
-
-- Fraud detection using classification models
-- Highly imbalanced dataset handling
-- Feature analysis and anomaly detection
-
-Repository:
-
-https://github.com/Khatantamir/credit-card-fraud-detection-ml-khatantamir
-
----
-
-## Sales Forecasting Time Series ML System
-
-Time series forecasting model that predicts future sales using historical retail data.
-
-Key features:
-
-- Time series analysis
-- Trend and seasonality modeling
-- Data visualization and forecasting
-
-Repository:
-
-https://github.com/Khatantamir/sales-forecasting-timeseries-ml-khatantamir
-
----
-
-# Technologies
-
-- Python
-- pandas
-- NumPy
-- scikit-learn
-- FastAPI
-- Streamlit
-- SQL
-- Machine Learning
-- Data Analysis
-
----
-
-# Career Goal
-
-My goal is to work as a **Data Scientist / Machine Learning Engineer**, building intelligent systems that help organizations make better data-driven decisions.
-
-I am particularly interested in:
-
-- Machine learning systems
-- recommendation systems
-- predictive analytics
-- applied AI in real-world business environments
-
----
-
-# Contact
-
-GitHub:  
-https://github.com/Khatantamir
-
-LinkedIn:  
-(Add your LinkedIn link here)
-
----
+## 🎯 Looking for
+AI / ML Engineer roles where models have to work in production, not just in a notebook.
