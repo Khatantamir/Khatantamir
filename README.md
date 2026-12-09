@@ -1,6 +1,6 @@
 # Hi, I'm Khatantamir 👋
 
-**AI Engineer** at Stairway LLC (Ulaanbaatar, Mongolia) · **M.S. Computer Science (Machine Learning)** student at Georgia Tech
+**AI Engineer** at Stairway LLC
 
 I build AI systems that run in production for real users: retrieval-augmented assistants, speech-to-notes pipelines, and the automation and data plumbing around them. I design them end to end, from architecture and auth to deployment, monitoring and failure handling, and I'm the sole engineer on everything below.
 
