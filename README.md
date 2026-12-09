@@ -1,6 +1,6 @@
 # Hi, I'm Khatantamir 
 
-**AI Engineer** at Stairway LLC
+**AI Engineer at Stairway**
 
 I build AI systems that run in production for real users: retrieval-augmented assistants, speech-to-notes pipelines, and the automation and data plumbing around them. I design them end to end, from architecture and auth to deployment, monitoring and failure handling, and I'm the sole engineer on everything below.
 
@@ -51,10 +51,6 @@ Flask + Claude API platform with AI chat, document analysis and live building te
 - **Automation & integration:** n8n, Power Automate, Power Apps, Microsoft Graph, Azure AD (certificate auth), REST APIs
 - **Infra:** Docker, Linux, Oracle Cloud, Render, GitHub
 - **Languages:** Python, TypeScript / JavaScript, SQL, PowerShell
-
-## 🎓 Education
-- **Georgia Institute of Technology** — M.S. Computer Science (OMSCS), Machine Learning specialization *(in progress)*
-- **University of Massachusetts Global** — B.S. Information Technology (2026). Capstone: scalable cloud infrastructure design (load balancing, PostgreSQL + data warehouse, RBAC, MFA)
 
 ## 🎯 Looking for
 AI / ML Engineer roles where models have to work in production, not just in a notebook.
