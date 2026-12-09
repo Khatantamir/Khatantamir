@@ -6,6 +6,15 @@ I build AI systems that run in production for real users: retrieval-augmented as
 
 ---
 
+## 📈 Featured open-source project
+
+### [Demand forecasting → inventory decisions](https://github.com/Khatantamir/inventory-demand-forecasting)
+Weekly demand forecasts for 500 real retail SKUs, judged by the stock each method needs to hit a service level, not just by forecast error.
+- Walk-forward backtest (26 weekly origins, leakage tests) of a global LightGBM model against naive, seasonal naive, moving average and Croston-SBA
+- Lost-sales (R, S) inventory simulation: at a 95% fill rate, LightGBM needs **20% less stock** than a 13-week moving average and **26% less** than last week's sales
+- Finding: the lowest-error model was not the cheapest to run the warehouse on. Bias matters more than WAPE
+- `Python` `LightGBM` `pandas` `Time series` `Inventory optimization` `pytest` `GitHub Actions`
+
 ## 🔧 What I've shipped
 
 ### Enterprise RAG assistant in Microsoft Teams
