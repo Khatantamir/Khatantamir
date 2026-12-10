@@ -6,7 +6,7 @@ I build AI systems that run in production for real users: retrieval-augmented as
 
 ---
 
-## 📈 Featured open-source project
+## 📈 Featured open-source projects
 
 ### [Demand forecasting → inventory decisions](https://github.com/Khatantamir/inventory-demand-forecasting)
 Weekly demand forecasts for 500 real retail SKUs, judged by the stock each method needs to hit a service level, not just by forecast error.
@@ -14,6 +14,14 @@ Weekly demand forecasts for 500 real retail SKUs, judged by the stock each metho
 - Lost-sales (R, S) inventory simulation: at a 95% fill rate, LightGBM needs **20% less stock** than a 13-week moving average and **26% less** than last week's sales
 - Finding: the lowest-error model was not the cheapest to run the warehouse on. Bias matters more than WAPE
 - `Python` `LightGBM` `pandas` `Time series` `Inventory optimization` `pytest` `GitHub Actions`
+
+### [Mongolian speech → meeting notes, measured](https://github.com/Khatantamir/mongolian-speech-notes)
+An open version of my production meeting-notes pipeline, where every stage is benchmarked instead of assumed.
+- Benchmarked **11 Whisper models** on Google FLEURS Mongolian with bootstrap CIs. Stock OpenAI `large-v3` gets **87.5% WER**, while a 244M-parameter Mongolian fine-tune gets **32% WER and runs 5× faster** on CPU
+- **Caught likely test-set contamination** in the two best-scoring community models with a train/test gap check
+- Schema-validated LLM extraction of action items, evidence-grounding check against hallucinated tasks, and map-reduce for long meetings. Benchmarked fully offline with local LLMs (Gemma, Qwen via Ollama)
+- Finding: missing speaker labels hurt action-item F1 more than 28% transcription error, so diarisation is the next thing to build
+- `Whisper` `faster-whisper` `LLM evaluation` `Pydantic` `Ollama` `pytest` `GitHub Actions`
 
 ## 🔧 What I've shipped
 
@@ -55,7 +63,7 @@ Flask + Claude API platform with AI chat, document analysis and live building te
 ---
 
 ## 🧠 Stack
-- **AI / ML:** RAG, embeddings, LLM agents, prompt design, scikit-learn, pandas, NumPy
+- **AI / ML:** RAG, embeddings, LLM agents and evaluation, speech recognition (Whisper), LightGBM, scikit-learn, pandas, NumPy
 - **Backend & data:** Python, Flask, FastAPI, SQL (SQLite / Turso / PostgreSQL), ETL
 - **Automation & integration:** n8n, Power Automate, Power Apps, Microsoft Graph, Azure AD (certificate auth), REST APIs
 - **Infra:** Docker, Linux, Oracle Cloud, Render, GitHub
